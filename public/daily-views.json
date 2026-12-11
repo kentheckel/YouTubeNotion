@@ -1,59 +1,59 @@
 {
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "channels": {
     "All The Smoke": {
       "channel_id": "UC2ozVs4pg2K3uFLw6-0ayCQ",
-      "total_views": 784676392,
+      "total_views": 785234570,
       "client_start": "2025-03-01"
     },
     "KG Certified": {
       "channel_id": "UCa9W_cPwwbDlwBwHOd1YWoQ",
-      "total_views": 123355386,
+      "total_views": 123378581,
       "client_start": "2025-03-01"
     },
     "Morning Kombat": {
       "channel_id": "UC9Qy3sHrr5wil-rkYcmcNcw",
-      "total_views": 61172032,
+      "total_views": 61203569,
       "client_start": "2025-03-01"
     },
     "All The Smoke Fight": {
       "channel_id": "UCFPoJNd0d4k1H9A6UOlikcg",
-      "total_views": 813199669,
+      "total_views": 813504388,
       "client_start": "2025-03-01"
     },
     "Ring Champs": {
       "channel_id": "UCBX_Qx_Hx5QTuEL72YVyn_A",
-      "total_views": 39059979,
+      "total_views": 39133716,
       "client_start": "2025-03-01"
     },
     "San Antonio Spurs": {
       "channel_id": "UCEZHE-0CoHqeL1LGFa2EmQw",
-      "total_views": 222361473,
+      "total_views": 223468528,
       "client_start": "2025-06-01"
     },
     "Killswitch": {
       "channel_id": "UCbwGkD8-Fbxun7zgzfC5kjg",
-      "total_views": 33405,
+      "total_views": 33416,
       "client_start": "2025-03-01"
     },
     "The Late Run": {
       "channel_id": "UCcZ6iVdTPU5g4pN3MaIbruw",
-      "total_views": 64829655,
+      "total_views": 64900612,
       "client_start": "2025-03-01"
     },
     "Michael Easter": {
       "channel_id": "UC-3foA4PyACqvubjyrlzIcg",
-      "total_views": 1827178,
+      "total_views": 1833644,
       "client_start": "2025-03-01"
     },
     "Anik & Florian": {
       "channel_id": "UCDqSRXkx0E58VdH__Y8expQ",
-      "total_views": 10470427,
+      "total_views": 10480126,
       "client_start": "2025-03-01"
     },
     "No Such Thing": {
       "channel_id": "UCFRiYABu5iXlkEF5ZCZd6wQ",
-      "total_views": 836989,
+      "total_views": 837129,
       "client_start": "2025-03-01"
     }
   },
@@ -19859,15 +19859,15 @@
       "_total": 2597724
     },
     "2026-12-06": {
-      "All The Smoke": 695868,
-      "KG Certified": 22368,
-      "Morning Kombat": 13621,
-      "All The Smoke Fight": 431858,
-      "Ring Champs": 19410,
+      "All The Smoke": 692076,
+      "KG Certified": 21810,
+      "Morning Kombat": 13498,
+      "All The Smoke Fight": 429313,
+      "Ring Champs": 19314,
       "Killswitch": 16,
-      "The Late Run": 73363,
-      "San Antonio Spurs": 446020,
-      "_total": 1702524
+      "The Late Run": 73150,
+      "San Antonio Spurs": 443826,
+      "_total": 1693003
     },
     "2026-12-07": {
       "All The Smoke": 538658,
@@ -19879,9 +19879,20 @@
       "The Late Run": 97633,
       "San Antonio Spurs": 375306,
       "_total": 1547794
+    },
+    "2026-12-08": {
+      "All The Smoke": 464666,
+      "KG Certified": 29578,
+      "Morning Kombat": 25228,
+      "All The Smoke Fight": 405373,
+      "Ring Champs": 28771,
+      "Killswitch": 4,
+      "The Late Run": 123938,
+      "San Antonio Spurs": 473009,
+      "_total": 1550567
     }
   },
-  "network_total_views": 2121822585,
+  "network_total_views": 2124008279,
   "earliest_date": "2022-01-01",
-  "latest_date": "2026-12-07"
+  "latest_date": "2026-12-08"
 }
